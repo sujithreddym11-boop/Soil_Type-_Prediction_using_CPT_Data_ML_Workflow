@@ -83,5 +83,5 @@ The model successfully classifies soil types with high accuracy, demonstrating t
 ---
 
 ## 👩‍💻 Author
-Sriya Ellapu
+Sujith Reddy Muthyamgari
 
